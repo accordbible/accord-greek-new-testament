@@ -163,7 +163,62 @@ speech boundaries — the `reportedSpeech` (`<rs>`/`</rs>`), `embeddedReportedSp
 so downstream readers can mark speech spans without any capital-letter
 heuristics.
 
-## 9. Provenance check (how this was verified)
+## 9. Other uses of capital letters
+
+14,031 capitalized words appear in the text. Beyond the direct-speech starts
+of §8, capitals serve five purposes:
+
+### 9.1 Sentence / paragraph starts — capitals mark sentences, not verses
+
+- **3,833 verse-initial capitals** — but capitals do *not* track verses:
+  **3,873 verses begin lowercase**, because they continue the previous
+  verse's sentence (Nestle/NA run-on flow):
+  Mt 1:21 opens mid-sentence with `τέξεται δὲ υἱὸν ...`, continuing Mt 1:20.
+- **186 mid-verse capitals directly after a full stop** — a new sentence
+  inside a verse.
+- 955× capitalized `Καὶ` (vs 8,025 lowercase) — sentence/paragraph openers
+  (`Καὶ ἐγένετο ...`).
+
+### 9.2 Proper names — the largest group
+
+1,413 distinct word forms **never appear lowercase** (Ἰησοῦς, Πέτρος, Δαυὶδ,
+Βηθλέεμ, Ἰουδαίοι, Δαυὶδ ...). The largest mid-verse group: 7,709 capitals
+follow an ordinary word with no intervening punctuation — mid-clause proper
+names (`τὸν Ἰακώβ`, `καὶ ἐν Βηθλέεμ`).
+
+### 9.3 Divine names / titles (nomina-sacra-style capitalization)
+
+The most distinctive feature of this text (Nestle-1904 style): words
+referring to God / Christ / the Spirit are **capitalized even mid-sentence**
+—including the article:
+
+| Form | Capitalized | Lowercase |
+|---|---|---|
+| θεός (θεός/θεοῦ/θεῷ…) | 996 | 18 |
+| κύριος (κύριος/κυρίου/κυρίῳ…) | 663 | 48 |
+| χριστός | 253 | 1 |
+| πνεῦμα | 143 | 54 |
+| υἱός | 134 | 37 |
+| article Ὁ/Ὃ (before a divine title, sentence start) | 359 | — |
+
+Examples: Mt 1:20 `ἄγγελος **Κ**υρίου`, Mt 3:16 `εἶδεν τὸ **Π**νεῦμα τοῦ
+**Θ**εοῦ`, Mt 2:14 `**Ὁ** δὲ ἐγερθεὶς παρέλαβεν ...`. The lowercase
+occurrences are the meaningful exceptions — human `κύριος` (a landowner:
+`κυρίῳ τῆς ἀμπέλου`), human/instrumental `πνεῦμα` — the capital cleanly
+disambiguates the referent.
+
+### 9.4 Questions
+
+`τί` is capitalized 124× when opening a question/speech (`Τί ζητεῖτε;`) vs
+220 lowercase (`τίνα με λέγετε εἶναι;`), and 89 capitals follow the Greek
+question mark, opening a reply speech.
+
+### 9.5 Appendix signs (trivial)
+
+13 capitals directly after the apparatus marks `=` `*` `+` — a sentence or
+paragraph happens to start there (e.g. Mt 5:44 `Ἀλλὰ= **Ἐ**ὰν πεινᾷ ...`).
+
+## 10. Provenance check (how this was verified)
 
 The word-level text of the database was reconstructed verse-by-verse from
 OGNT v3.3 (`OpenGNT_version3_3.csv`, column `〔OGNTk｜OGNTu｜OGNTa｜lexeme｜rmac｜sn〕`,
