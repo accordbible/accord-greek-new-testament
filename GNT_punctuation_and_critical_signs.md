@@ -194,18 +194,18 @@ referring to God / Christ / the Spirit are **capitalized even mid-sentence**
 
 | Form | Capitalized | Lowercase |
 |---|---|---|
-| θεός (θεός/θεοῦ/θεῷ…) | 996 | 18 |
-| κύριος (κύριος/κυρίου/κυρίῳ…) | 663 | 48 |
-| χριστός | 253 | 1 |
-| πνεῦμα | 143 | 54 |
-| υἱός | 134 | 37 |
-| article Ὁ/Ὃ (before a divine title, sentence start) | 359 | — |
+| θεός (θεός/θεοῦ/θεῷ/θεόν/θεάν…) | 1,285 | 24 |
+| κύριος (κύριος/κυρίου/κυρίῳ/κύριε…) | 628 | 63 |
+| χριστός (all case-forms) | 526 | 1 |
+| πνεῦμα (all case-forms) | 214 | 109 |
+| υἱός (all case-forms) | 199 | 106 |
+| article Ὁ/Ὃ (sentence-initial before a divine title) | 359 | — |
 
 Examples: Mt 1:20 `ἄγγελος **Κ**υρίου`, Mt 3:16 `εἶδεν τὸ **Π**νεῦμα τοῦ
 **Θ**εοῦ`, Mt 2:14 `**Ὁ** δὲ ἐγερθεὶς παρέλαβεν ...`. The lowercase
 occurrences are the meaningful exceptions — human `κύριος` (a landowner:
-`κυρίῳ τῆς ἀμπέλου`), human/instrumental `πνεῦμα` — the capital cleanly
-disambiguates the referent.
+`κυρίῳ τῆς ἀμπέλου`), human/evil `πνεύματα`, human `υἱοί` (sons of Zebedee) —
+the capital cleanly disambiguates the referent.
 
 ### 9.4 Questions
 

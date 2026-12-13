@@ -39,6 +39,12 @@ check back for updates, or watch/star this repository to get notified.
   - [`apparatus_equals_signs.tsv`](apparatus_equals_signs.tsv) — 267 words marked `=` (minor orthographical difference from NA28)
   - [`apparatus_asterisk_signs.tsv`](apparatus_asterisk_signs.tsv) — 61 words marked `*` (reading differs from NA28)
   - [`apparatus_plus_signs.tsv`](apparatus_plus_signs.tsv) — 56 words marked `+` (adopted from BHP / Byzantine textform)
+- **[Feature Inventory: What the GNT Carries Beyond Pure Text](GNT_feature_inventory.md)** —
+  every annotation layer of the database's GNT: verse-level tables (Strong
+  chains, clickable HTML interlinear), per-word linguistic features (clause
+  segmentation, BDAG/LSJ context-specific senses, transliteration,
+  pronunciation, RMAC parsing, GlobalIDs), red-letter / heading / linebreak /
+  paragraph flags, and the apparatus and capital-letter conventions.
 
 ## Datasets and derivative works
 
