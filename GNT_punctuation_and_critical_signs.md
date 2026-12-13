@@ -128,7 +128,42 @@ Distribution highlights:
   Lk 18:4; `ὁ3 Παῦλος4 μεγάλῃ1` Acts 16:28). Worth cleaning in a future
   refinement pass.
 
-## 8. Provenance check (how this was verified)
+## 8. How direct speech is signaled
+
+The text uses **no quotation marks at all**; direct speech is identified by
+three cooperating cues (the standard Greek editorial, Nestle/BFBS-family
+convention):
+
+1. **The introductory verb** — λέγει, εἶπεν, εἶπαν, ἔφη, ἀποκριθείς/ἀπεκρίθη, ἔλεγεν …
+2. **Punctuation closing the introduction** — almost always the *ano teleia*
+   (raised dot `·`), sometimes a comma or nothing:
+   `εἶπεν·` 162×, `λέγει·` 46×, `εἶπαν·` 43×, `ἔφη·` 22×.
+3. **A capitalized first letter on the spoken words**, even mid-verse:
+
+   - Mt 9:6 `... ἀφιέναι ἁμαρτίας— τότε λέγει τῷ παραλυτικῷ· **Ἐ**γερθεὶς ἆρόν σου τὴν κλίνην ...`
+
+Counts (full-text audit):
+
+| Cue | Count |
+|---|---|
+| Speech verb + (optional `·`) + **capitalized** next word | 317 |
+| Speech verb + **lowercase** next word | 655 — *not* speech starts (object/connective follows: `εἶπεν αὐτοῖς`, `λέγει δὲ`) |
+| Mid-verse capitals directly following the ano teleia | 458 (of 1,163 mid-verse capitals) |
+| Speech-start capitals following the Greek question mark `؛` | 14 — a reply opens the speech: Mk 8:29 `τίνα με λέγετε εἶναι؛ **Ἀ**ποκριθεὶς ὁ Πέτρος λέγει αὐτῷ ...` |
+
+**Caveat:** a mid-verse capital alone does *not* identify speech — 1,163
+mid-verse capitalized words exist, many of them proper names (e.g. the
+genealogy `... ἐκ τῆς Θάμαρ, **Φ**αρὲς δὲ ...` after a comma). The reliable
+in-text signature is *introductory verb + closing punctuation + capital*.
+
+**Machine-readable alternative:** the OGNT source data itself carries explicit
+speech boundaries — the `reportedSpeech` (`<rs>`/`</rs>`), `embeddedReportedSpeech`
+(`<ers>`/`</ers>`) and `OTquotation` (`<ot>`/`</ot>`) word-level columns of
+[OpenGNT_keyedFeatures.csv](https://github.com/eliranwong/OpenGNT/blob/master/OpenGNT_keyedFeatures.csv.zip),
+so downstream readers can mark speech spans without any capital-letter
+heuristics.
+
+## 9. Provenance check (how this was verified)
 
 The word-level text of the database was reconstructed verse-by-verse from
 OGNT v3.3 (`OpenGNT_version3_3.csv`, column `〔OGNTk｜OGNTu｜OGNTa｜lexeme｜rmac｜sn〕`,
