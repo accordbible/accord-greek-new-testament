@@ -27,6 +27,19 @@ use with the [AccordBible](https://accordbible.org) project
 Uploads of new datasets will be available in this repository soon. Please
 check back for updates, or watch/star this repository to get notified.
 
+## Documentation already available 📖
+
+- **[Punctuation & Critical Signs in the Greek New Testament](GNT_punctuation_and_critical_signs.md)** —
+  a full audit of the punctuation style of the GNT text (books 40–66 in the
+  project's morphology database): the word-final punctuation convention, the
+  em dash, the `[[ ]]` editorial enclosures of the Longer Ending of Mark and
+  the Pericope Adulterae, and the complete provenance check against OGNT v3.3.
+- Complete occurrence lists of the small apparatus signs, each row carrying
+  the OGNT alternate reading it maps to:
+  - [`apparatus_equals_signs.tsv`](apparatus_equals_signs.tsv) — 267 words marked `=` (minor orthographical difference from NA28)
+  - [`apparatus_asterisk_signs.tsv`](apparatus_asterisk_signs.tsv) — 61 words marked `*` (reading differs from NA28)
+  - [`apparatus_plus_signs.tsv`](apparatus_plus_signs.tsv) — 56 words marked `+` (adopted from BHP / Byzantine textform)
+
 ## Datasets and derivative works
 
 > **TODO:** descriptions of the datasets and derivative works included in
@@ -75,7 +88,7 @@ released under the following license:
 [Eliran Wong](https://marvel.bible) is licensed under a
 [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/).
 Based on a work at [https://github.com/eliranwong/OpenGNT](https://github.com/eliranwong/OpenGNT).
-Online Readers are available at [https://Marvel.Bible](https://marvel.bible)
+Online Readers are available at [https://app.biblemate.ai](https://app.biblemate.ai)
 and [https://OpenGNT.com](https://OpenGNT.com). Permissions beyond the scope
 of this license may be available at
 [https://marvel.bible/contact/contactform.php](https://marvel.bible/contact/contactform.php).
