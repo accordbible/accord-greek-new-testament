@@ -1,6 +1,6 @@
-# Greek New Testament
+# Accord Greek New Testament
 
-Greek New Testament — base text &amp; enhanced datasets · new uploads coming soon
+Accord Greek New Testament — base text &amp; enhanced datasets · new uploads coming soon
 
 This is an extended project of the original repository
 [eliranwong/OpenGNT](https://github.com/eliranwong/OpenGNT)
